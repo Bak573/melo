@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Melo Dakar | Restaurant Gastronomique Premium à Dakar</title>
+    <meta name="description" content="Découvrez Melo Dakar, une expérience gastronomique immersive où les saveurs locales rencontrent l'élégance contemporaine. Réservez votre table." />
+    <meta property="og:title" content="Melo Dakar | Restaurant Gastronomique" />
+    <meta property="og:description" content="L'art culinaire réinventé à Dakar. Réservez votre table pour une expérience inoubliable." />
+    <meta property="og:type" content="restaurant" />
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Melo Dakar",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "description": "L'art culinaire réinventé à Dakar. Une expérience gastronomique immersive.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Almadies, Route des Méridiens",
+        "addressLocality": "Dakar",
+        "addressCountry": "SN"
+      },
+      "telephone": "+221338000000",
+      "servesCuisine": "Gastronomique, Fusion, Sénégalaise",
+      "priceRange": "$$$",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+          ],
+          "opens": "12:00",
+          "closes": "23:30"
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
